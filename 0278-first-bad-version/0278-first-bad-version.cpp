@@ -4,28 +4,21 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        if(isBadVersion(n/2))
+        int start = 1, end = n;
+        int mid;
+        while(start < end)
         {
-            for(int i = 1; i <= n/2; i++)
+            mid = start + (end - start)/2;
+            if(isBadVersion(mid))
             {
-                if(isBadVersion(i))
-                {
-                    return i;
-                }
+                end = mid;
+            }
+            else
+            {
+                start = mid + 1;
             }
         }
-        else
-        {
-            for(int i = n/2; i <= n; i++)
-            {
-                if(isBadVersion(i))
-                {
-                    return i;
-                }
-            }
-        }
-        
-        return -1;
+        return start;
     }
     
 };
