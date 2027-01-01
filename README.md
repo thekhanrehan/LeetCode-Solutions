@@ -34,4 +34,8 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
