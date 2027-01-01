@@ -20,6 +20,7 @@ Solutions are automatically organized by problem number and title. Each folder c
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## String
@@ -38,4 +39,8 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
