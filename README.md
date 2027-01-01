@@ -48,4 +48,12 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0136-single-number](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0136-single-number) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
