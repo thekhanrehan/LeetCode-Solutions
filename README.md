@@ -21,6 +21,7 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -29,4 +30,8 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
