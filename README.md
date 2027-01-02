@@ -28,6 +28,7 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [1796-second-largest-digit-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Trie
 |  |
 | ------- |
@@ -44,6 +45,7 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
