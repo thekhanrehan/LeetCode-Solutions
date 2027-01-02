@@ -28,6 +28,7 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Trie
 |  |
@@ -37,6 +38,7 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -58,4 +60,20 @@ Solutions are automatically organized by problem number and title. Each folder c
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/thekhanrehan/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
